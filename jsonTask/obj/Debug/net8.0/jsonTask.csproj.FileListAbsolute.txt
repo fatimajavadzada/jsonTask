@@ -1,0 +1,17 @@
+C:\Users\ASUS\source\repos\jsonTask\jsonTask\bin\Debug\net8.0\jsonTask.exe
+C:\Users\ASUS\source\repos\jsonTask\jsonTask\bin\Debug\net8.0\jsonTask.deps.json
+C:\Users\ASUS\source\repos\jsonTask\jsonTask\bin\Debug\net8.0\jsonTask.runtimeconfig.json
+C:\Users\ASUS\source\repos\jsonTask\jsonTask\bin\Debug\net8.0\jsonTask.dll
+C:\Users\ASUS\source\repos\jsonTask\jsonTask\bin\Debug\net8.0\jsonTask.pdb
+C:\Users\ASUS\source\repos\jsonTask\jsonTask\obj\Debug\net8.0\jsonTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\source\repos\jsonTask\jsonTask\obj\Debug\net8.0\jsonTask.AssemblyInfoInputs.cache
+C:\Users\ASUS\source\repos\jsonTask\jsonTask\obj\Debug\net8.0\jsonTask.AssemblyInfo.cs
+C:\Users\ASUS\source\repos\jsonTask\jsonTask\obj\Debug\net8.0\jsonTask.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\source\repos\jsonTask\jsonTask\obj\Debug\net8.0\jsonTask.dll
+C:\Users\ASUS\source\repos\jsonTask\jsonTask\obj\Debug\net8.0\refint\jsonTask.dll
+C:\Users\ASUS\source\repos\jsonTask\jsonTask\obj\Debug\net8.0\jsonTask.pdb
+C:\Users\ASUS\source\repos\jsonTask\jsonTask\obj\Debug\net8.0\jsonTask.genruntimeconfig.cache
+C:\Users\ASUS\source\repos\jsonTask\jsonTask\obj\Debug\net8.0\ref\jsonTask.dll
+C:\Users\ASUS\source\repos\jsonTask\jsonTask\obj\Debug\net8.0\jsonTask.csproj.AssemblyReference.cache
+C:\Users\ASUS\source\repos\jsonTask\jsonTask\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\ASUS\source\repos\jsonTask\jsonTask\obj\Debug\net8.0\jsonTask.csproj.Up2Date
